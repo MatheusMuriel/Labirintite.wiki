@@ -33,9 +33,8 @@ O estado atual do jogo é representado pelo seu estado EA.
 Os estados futuros são representados pela sua transição T.
 
 
-
-
-O ponto de inicio sempre vai ser A1 e o ponto final sempre vai ser o maior código possível. 
+![](https://i.imgur.com/60C4iGr.png)
+![](https://i.imgur.com/UGm7E2o.png)
 
 
 
