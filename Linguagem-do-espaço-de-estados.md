@@ -17,7 +17,7 @@ Ex:
 * EA = T65
 
 
-Uma transição é representada por: T = (<EA>, <DIREÇAO>). _T = Transição_
+Uma transição é representada por: T = (< EA >, <DIREÇAO>). _T = Transição_
 
 Ex:
 * T = (B34,DIREITA)
