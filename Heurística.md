@@ -20,5 +20,9 @@ Ex:
 
 
 Distancia Vertical = 2 
+
+
 Distancia Horizontal = 2
+
+
 heurística = Distancia Vertical + Distancia Horizontal = 4
